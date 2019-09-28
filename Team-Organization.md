@@ -28,7 +28,8 @@ In reality, we're all likely going to be doing a bit of everything. Here's a lit
 - Establish minimum viable product (MVP)
 - Make other decisions about project scope/requirements
 - Weekly status reports
-- Configuration management (see https://en.wikipedia.org/wiki/Software_configuration_management)
+- Configuration management
+  - Manage 3rd party library use and attribution
 
 ### Lance Haderlie (Chief Architect/dev/sound curation)
 - Design implementation of project requirements. This might include:

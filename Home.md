@@ -1,4 +1,4 @@
-# Project Summary
+# Swipe Soundboard - summary
 Life is more fun with a soundboard, (for anyone who doesn't know what that means, think all the silly sound effects that sitcoms and YouTubers use during their shows, laugh tracks, badump tsh, sad trombone sounds, silly music clips, etc).
 
 However, creating and using a soundboard is challenging, time-consuming, and requires more effort than most people have to expend on something that's just for fun.

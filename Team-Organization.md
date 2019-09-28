@@ -1,3 +1,8 @@
+# Contents
+- [Team Members](#team-members)
+- [Team Org Chart](#team-org-chart)
+- [Team Roles and Responsibilities](#team-roles-and-responsibilities)
+
 # Team members
 
 - Lance Haderlie

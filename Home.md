@@ -18,3 +18,6 @@ Future goals would be the ability to add mp3s. Then potentially more "online lib
 <!-- - [Testing/SQA](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Testing-and-SQA) -->
 <!-- - [WIP demo](https://github.com/swipe-soundboard/swipe-soundboard/wiki/WIP-demo) -->
 <!-- - [Demo and product pitch](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Demo-and-Product-Pitch) -->
+
+# Weekly Status Reports
+see [Weekly Status Reports](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Weekly-Status-Reports)

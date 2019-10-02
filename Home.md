@@ -12,7 +12,7 @@ Future goals would be the ability to add mp3s. Then potentially more "online lib
 # Deliverables
 
 - [Team Organization](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Team-Organization)
-<!-- - [Requirements](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Requirements) -->
+- [Requirements](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Requirements)
 <!-- - [PERT/Gantt](https://github.com/swipe-soundboard/swipe-soundboard/wiki/PERT-and-Gantt-Charts) -->
 <!-- - [Architecture and Design](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Architecture-and-Design) -->
 <!-- - [Testing/SQA](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Testing-and-SQA) -->

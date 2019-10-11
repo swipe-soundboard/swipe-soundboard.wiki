@@ -7,13 +7,11 @@ Enter Swipe Soundboard: A screen-within-a-screen widget on your phone that takes
 
 The app would initially come with a standard library of mappable sound-bites. Map your favorites and always have a silly sound to go with a silly situation.
 
-Future goals would be the ability to add mp3s. Then potentially more "online library" functionality if the project progresses to that point.
-
 # Deliverables
 
 - [Team Organization](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Team-Organization)
 - [Requirements](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Requirements)
-<!-- - [PERT/Gantt](https://github.com/swipe-soundboard/swipe-soundboard/wiki/PERT-and-Gantt-Charts) -->
+- [PERT/Gantt](https://github.com/swipe-soundboard/swipe-soundboard/wiki/PERT-and-Gantt-Charts)
 <!-- - [Architecture and Design](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Architecture-and-Design) -->
 <!-- - [Testing/SQA](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Testing-and-SQA) -->
 <!-- - [WIP demo](https://github.com/swipe-soundboard/swipe-soundboard/wiki/WIP-demo) -->

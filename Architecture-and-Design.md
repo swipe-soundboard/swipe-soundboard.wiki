@@ -32,3 +32,5 @@ The last tab will allow you to view existing PTSMs.
 <img src="https://user-images.githubusercontent.com/37083710/67151469-dfbf3b00-f283-11e9-89d2-14b3bf378e2e.png" width="180">
 
 # Architecture
+
+![Swipe-Soundboard Architecture](https://user-images.githubusercontent.com/37083710/67152129-f4083580-f28d-11e9-8912-b470691775f2.png)

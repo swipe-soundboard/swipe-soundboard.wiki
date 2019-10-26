@@ -13,7 +13,7 @@ The app would initially come with a standard library of mappable sound-bites. Ma
 - [Requirements](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Requirements)
 - [PERT/Gantt](https://github.com/swipe-soundboard/swipe-soundboard/wiki/PERT-and-Gantt-Charts)
 - [Architecture and Design](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Architecture-and-Design)
-<!-- - [Testing/SQA](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Testing-and-SQA) -->
+- [Testing/SQA](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Testing-and-SQA)
 <!-- - [WIP demo](https://github.com/swipe-soundboard/swipe-soundboard/wiki/WIP-demo) -->
 <!-- - [Demo and product pitch](https://github.com/swipe-soundboard/swipe-soundboard/wiki/Demo-and-Product-Pitch) -->
 

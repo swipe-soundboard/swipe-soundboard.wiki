@@ -4,3 +4,4 @@
 - [Week 4 (Oct 19)](https://swipe-soundboard.s3-us-west-1.amazonaws.com/status-reports/status-report-4.xlsx)
 - [Week 5 (Oct 26)](https://swipe-soundboard.s3-us-west-1.amazonaws.com/status-reports/status-report-5.xlsx)
 - [Week 6 (Nov 2)](https://swipe-soundboard.s3-us-west-1.amazonaws.com/status-reports/status-report-6.xlsx)
+- [Week 7 (Nov 9)](https://swipe-soundboard.s3-us-west-1.amazonaws.com/status-reports/status-report-7.xlsx)
